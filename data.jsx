@@ -316,18 +316,21 @@ const CASE_STUDIES = {
 // CV / Resume
 const CV = {
   en: {
-    intro: "Product Designer with 5 years of experience creating intuitive, scalable solutions for complex SaaS platforms, DAM systems and design tools including AI-driven products. Passionate about working on complex software in close collaboration with cross-functional Scrum teams.",
+    intro: "Product Designer based in Rotterdam, designing and shipping complex SaaS products. I cover the full path from research to pushing changes to production. Working AI first, I bring my designs to life in Figma Make, Claude Design or directly in code on a branch, so I can feel how they really work before they ship. I work closely with cross functional Scrum teams, because achieving goals together is what I enjoy most.",
     experience: [
-      { co: "Storyteq", role: "Product Designer", yr: "Nov 2024 - Now", loc: "Software", tags: ["SaaS", "DAM", "Design Tool", "Design System", "AI-Features", "Mixpanel (Data)", "Claude (Code)", "Vibe Coding", "Cross-Functional", "Stakeholders", "User Testing", "Research", "Maze", "Jira"], bullets: [
-        "An AI-driven DAM that tags every element in an asset as a separate smart object, so teams can find, track, and reuse content instead of recreating it.",
-        "A creative automation module that turns Photoshop, Figma, or After Effects masters into dynamic templates, generating on-brand variations for video, digital, and print in batches."
+      { co: "Storyteq", role: "Product Designer", yr: "Nov 2024 - Current", loc: "SaaS", tags: ["SaaS", "DAM", "Design Tool", "Design System", "AI-Features", "Mixpanel (Data)", "Claude (Code)", "Vibe Coding", "Cross-Functional", "Stakeholders", "User Testing", "Research", "Maze", "Jira"], bullets: [
+        "Design the creative automation module for on brand video, digital and print at scale.",
+        "Design AI tools like AI Variants and AI Resizer, from concept to release.",
+        "Prototype in Figma Make, Claude Design and code, and ship UI changes via merge requests.",
+        "Design for three stream teams, maintain the design system and own Mixpanel tracking."
       ]},
-      { co: "JEX", role: "UX Designer", yr: "Aug 2021 - Nov 2024", loc: "Software", tags: ["SaaS", "Backoffice", "CRM", "ERP", "ATS", "Condence (Data)", "Design System", "User Flows", "Information Architecture", "Research", "Interviews", "Stakeholders", "Maze", "Azure DevOps", "Ideation"], bullets: [
-        "A workforce-management platform built for staffing agencies, handling employees, clients, contracts, hours, costs, and compliance in one place.",
-        "A CRM component of an all-in-one staffing platform that also spans ATS, matching, scheduling, Backoffice, and ESS."
+      { co: "JEX", role: "UX Designer", yr: "Aug 2021 - Nov 2024", loc: "SaaS", tags: ["SaaS", "Backoffice", "CRM", "ERP", "ATS", "Condence (Data)", "Design System", "User Flows", "Information Architecture", "Research", "Interviews", "Stakeholders", "Maze", "Azure DevOps", "Ideation"], bullets: [
+        "Designed the back office for employees, clients, contracts, hours and compliance.",
+        "Designed the CRM module of an all in one staffing platform.",
+        "Structured the information architecture across the platform."
       ]},
-      { co: "Povis", role: "UX/UI Designer", yr: "Feb 2021 - Jun 2021", loc: "Graduation Project", tags: ["POS", "Research", "Interviews", "User Testing", "Redesign", "User Flows", "Ideation", "Stakeholders"], bullets: [
-        "A modular POS ecosystem aimed at small businesses, differentiated by its wide range of integrations and hands-on service.",
+      { co: "Povis", role: "UX/UI Design Thesis", yr: "Feb 2021 - Jun 2021", loc: "POS System", tags: ["POS", "Research", "Interviews", "User Testing", "Redesign", "User Flows", "Ideation", "Stakeholders"], bullets: [
+        "Research & Redesign Project: researched and redesigned a modular POS ecosystem for small businesses.",
       ]},
       { co: "SalesRed", role: "UX/UI Designer", yr: "Sep 2020 - Nov 2020", loc: "Internship", tags: ["ERP", "Research", "Interviews", "User Testing", "Redesign", "Web Design"], bullets: [
         "A cloud-based ERP solution for SMEs in which quotation and cost calculation take centre stage, covering the full path from request to invoice."
@@ -346,18 +349,21 @@ const CV = {
     ]
   },
   nl: {
-    intro: "Product Designer met 5 jaar ervaring in het ontwerpen van intuïtieve, schaalbare oplossingen voor complexe SaaS-platforms, DAM-systemen en design tools inclusief AI-gedreven oplossingen. Gedreven door het werken aan complexe software in nauwe samenwerking met cross-functionele Scrum-teams.",
+    intro: "Product Designer uit Rotterdam die aan complexe SaaS producten werkt. Ik doorloop het hele traject, van research tot het doorvoeren van wijzigingen in productie. Ik werk AI first en breng mijn ontwerpen tot leven in Figma Make, Claude Design of direct in code op een branch, zodat ik ervaar hoe het echt werkt voordat het live gaat. Ik werk graag in Scrum teams, zodat je samen doelen kunt behalen.",
     experience: [
-      { co: "Storyteq", role: "Product Designer", yr: "Nov 2024 - nu", loc: "Software", tags: ["SaaS", "DAM", "Design Tool", "Design System", "AI-Features", "Mixpanel (Data)", "Claude (Code)", "Vibe Coding", "Cross-Functional", "Stakeholders", "User Testing", "Research", "Maze", "Jira"], bullets: [
-        "Een AI-gedreven DAM die elk element in een asset als een apart smart object tagt, zodat teams content kunnen vinden, volgen en hergebruiken in plaats van opnieuw te maken.",
-        "Een creative-automation-module die Photoshop-, Figma- of After Effects-masters omzet in dynamische templates en in batches on-brand varianten genereert voor video, digitaal en print."
+      { co: "Storyteq", role: "Product Designer", yr: "Nov 2024 - heden", loc: "SaaS", tags: ["SaaS", "DAM", "Design Tool", "Design System", "AI-Features", "Mixpanel (Data)", "Claude (Code)", "Vibe Coding", "Cross-Functional", "Stakeholders", "User Testing", "Research", "Maze", "Jira"], bullets: [
+        "Ontwerp de creative automation module voor on brand video, digitaal en print op schaal.",
+        "Ontwerp AI tools zoals AI Variants en AI Resizer, van concept tot release.",
+        "Prototype in Figma Make, Claude Design en code, en ship UI wijzigingen via merge requests.",
+        "Ontwerp voor drie stream teams, onderhoud het design system en ben eigenaar van de Mixpanel tracking."
       ]},
-      { co: "JEX", role: "UX Designer", yr: "Aug 2021 - Nov 2024", loc: "Software", tags: ["SaaS", "Backoffice", "CRM", "ERP", "ATS", "Condence (Data)", "Design System", "User Flows", "Information Architecture", "Research", "Interviews", "Stakeholders", "Maze", "Azure DevOps", "Ideation"], bullets: [
-        "Een workforce-managementplatform gebouwd voor uitzendbureaus, dat medewerkers, klanten, contracten, uren, kosten en compliance op één plek beheert.",
-        "Een CRM-onderdeel van een all-in-one uitzendplatform dat ook ATS, matching, planning, Backoffice en ESS omvat."
+      { co: "JEX", role: "UX Designer", yr: "Aug 2021 - Nov 2024", loc: "SaaS", tags: ["SaaS", "Backoffice", "CRM", "ERP", "ATS", "Condence (Data)", "Design System", "User Flows", "Information Architecture", "Research", "Interviews", "Stakeholders", "Maze", "Azure DevOps", "Ideation"], bullets: [
+        "Ontwierp de back office voor medewerkers, klanten, contracten, uren en compliance.",
+        "Ontwierp de CRM module van een all in one uitzendplatform.",
+        "Structureerde de informatiearchitectuur van het hele platform."
       ]},
-      { co: "Povis", role: "UX/UI Designer", yr: "Feb 2021 - Jun 2021", loc: "Afstudeerproject", tags: ["POS", "Research", "Interviews", "User Testing", "Redesign", "User Flows", "Ideation", "Stakeholders"], bullets: [
-        "Een modulair POS-ecosysteem gericht op kleine ondernemers, onderscheidend door het brede aanbod aan integraties en persoonlijke service.",
+      { co: "Povis", role: "Afstudeerproject UX/UI Design", yr: "Feb 2021 - Jun 2021", loc: "POS systeem", tags: ["POS", "Research", "Interviews", "User Testing", "Redesign", "User Flows", "Ideation", "Stakeholders"], bullets: [
+        "Research & redesign project: onderzocht en herontwierp een modulair POS ecosysteem voor kleine ondernemers.",
       ]},
       { co: "SalesRed", role: "UX/UI Designer", yr: "Sep 2020 - Nov 2020", loc: "Stage", tags: ["ERP", "Research", "Interviews", "User Testing", "Redesign", "Web Design"], bullets: [
         "Een cloud-based ERP-oplossing voor mkb waarin offertes en kostenberekening centraal staan, van aanvraag tot factuur."
@@ -394,7 +400,7 @@ const COPY = {
       heading: "About me",
       lede: "I'm Rowan, Product Designer based in Rotterdam, but currently active in Amsterdam.",
       paragraphs: [
-        "I focus on making complex technical workflows feel simple and intuitive, but I also have experience setting up design systems, workshops, user testing, research, data analysis and more.",
+        "What I enjoy most is taking something complicated and making it feel easy to use. Along the way I've also built design systems, run workshops and user tests, done research and dug into data to see what actually works.",
         "I'm at my best when I collaborate with others and shape ideas together."
       ],
       photoCaption: "Rotterdam, 2026",
